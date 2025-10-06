@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+select, option {
+  color: white;
+  background-color: #23BE0A;
+}
+
+a.active{
+  color: #59C6D2;
+  font-weight: 500;
+  border: 1px solid #59C6D2;
+  padding: 5px;
+  border-radius: 5px;
+}
+a.pending{
+  color: blue;
+}
+
+a.transitioning {
+  view-transition-name: my-transition;
+}
